@@ -8,51 +8,51 @@
     tools:context=".GeziRehberiActivity">
 
     <TextView
-        android:id="@+id/textView_YerBİlgisi"
-        android:layout_width="640dp"
-        android:layout_height="62dp"
+        android:id="@+id/textView_YerBilgisi"
+        android:layout_width="360dp"
+        android:layout_height="51dp"
         android:text="Yer Bilgisi"
-        tools:layout_editor_absoluteX="80dp"
-        tools:layout_editor_absoluteY="78dp" />
+        tools:layout_editor_absoluteX="25dp"
+        tools:layout_editor_absoluteY="38dp" />
 
     <ImageView
         android:id="@+id/imageView"
-        android:layout_width="449dp"
-        android:layout_height="338dp"
-        android:src="@tools:sample/avatars"
-        tools:layout_editor_absoluteX="176dp"
-        tools:layout_editor_absoluteY="150dp" />
+        android:layout_width="242dp"
+        android:layout_height="226dp"
+        app:srcCompat="@android:drawable/presence_online"
+        tools:layout_editor_absoluteX="84dp"
+        tools:layout_editor_absoluteY="97dp" />
 
     <TextView
         android:id="@+id/textView_ulkeBilgi"
-        android:layout_width="636dp"
-        android:layout_height="60dp"
+        android:layout_width="360dp"
+        android:layout_height="51dp"
         android:text="Ülke Bilgisi"
-        tools:layout_editor_absoluteX="82dp"
-        tools:layout_editor_absoluteY="500dp" />
-
-    <TextView
-        android:id="@+id/textView_Tarihce"
-        android:layout_width="636dp"
-        android:layout_height="264dp"
-        android:text="Tarihçe"
-        tools:layout_editor_absoluteX="84dp"
-        tools:layout_editor_absoluteY="638dp" />
+        tools:layout_editor_absoluteX="25dp"
+        tools:layout_editor_absoluteY="340dp" />
 
     <TextView
         android:id="@+id/textView_SehirBilgi"
-        android:layout_width="636dp"
-        android:layout_height="60dp"
+        android:layout_width="360dp"
+        android:layout_height="51dp"
         android:text="Şehir Bilgisi"
-        tools:layout_editor_absoluteX="84dp"
-        tools:layout_editor_absoluteY="568dp" />
+        tools:layout_editor_absoluteX="25dp"
+        tools:layout_editor_absoluteY="401dp" />
+
+    <TextView
+        android:id="@+id/textView_Tarihce"
+        android:layout_width="358dp"
+        android:layout_height="101dp"
+        android:text="Tarihçe"
+        tools:layout_editor_absoluteX="29dp"
+        tools:layout_editor_absoluteY="468dp" />
 
     <TextView
         android:id="@+id/textView_Hakkinda"
-        android:layout_width="636dp"
-        android:layout_height="264dp"
+        android:layout_width="361dp"
+        android:layout_height="123dp"
         android:text="Hakkında"
-        tools:layout_editor_absoluteX="84dp"
-        tools:layout_editor_absoluteY="914dp" />
+        tools:layout_editor_absoluteX="26dp"
+        tools:layout_editor_absoluteY="580dp" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>

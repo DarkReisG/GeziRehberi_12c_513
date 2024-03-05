@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/frameLayout2"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".tr_bilgiFragment" >
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="408dp"
+        android:layout_height="589dp"
+        tools:layout_editor_absoluteY="65dp"
+        tools:ignore="MissingConstraints">
+
+        <TextView
+            android:id="@+id/editText_YerAdiGir"
+            android:layout_width="317dp"
+            android:layout_height="43dp"
+            android:text="Yer Adını Giriniz."
+            tools:layout_editor_absoluteX="46dp"
+            tools:layout_editor_absoluteY="34dp" />
+
+        <TextView
+            android:id="@+id/editText_UlkesiniGir"
+            android:layout_width="317dp"
+            android:layout_height="43dp"
+            android:text="Bulunduğu Ülkeyi Giriniz."
+            tools:layout_editor_absoluteX="46dp"
+            tools:layout_editor_absoluteY="77dp" />
+
+        <TextView
+            android:id="@+id/editText_SehriGir"
+            android:layout_width="317dp"
+            android:layout_height="43dp"
+            android:text="Bulunduğu Şehri Giriniz."
+            tools:layout_editor_absoluteX="46dp"
+            tools:layout_editor_absoluteY="120dp" />
+
+        <TextView
+            android:id="@+id/editText_TarihcesiniGir"
+            android:layout_width="317dp"
+            android:layout_height="43dp"
+            android:text="Tarihçesini Giriniz."
+            tools:layout_editor_absoluteX="46dp"
+            tools:layout_editor_absoluteY="163dp" />
+
+        <TextView
+            android:id="@+id/editText_HakkındaGiris"
+            android:layout_width="318dp"
+            android:layout_height="154dp"
+            android:text="Hakkında Bilgi Giriniz."
+            tools:ignore="DuplicateIds"
+            tools:layout_editor_absoluteX="46dp"
+            tools:layout_editor_absoluteY="205dp" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>
